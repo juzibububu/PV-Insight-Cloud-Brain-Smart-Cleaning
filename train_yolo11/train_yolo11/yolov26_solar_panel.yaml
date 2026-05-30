@@ -1,0 +1,9 @@
+names:
+  0: bird_drop
+  1: cracked
+  2: dusty
+  3: panel
+path: "E:\\\u9879\u76EE\u6587\u4EF6\\\u5149\u4F0F\\\u6E90\u4EE3\u7801\\YOLOv11\\train_yolo11\\\
+  train_yolo11\\yolo_dataset"
+train: train/images
+val: val/images
